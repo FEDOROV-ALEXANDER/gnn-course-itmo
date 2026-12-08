@@ -3,3 +3,9 @@
 __pycache__/
 *.pyc
 .idea/
+data/
+.venv/
+kaggle_solution/cache/
+kaggle_solution/submission*.csv
+kaggle_solution/teammate/cache/
+kaggle_solution/teammate/submissions/
