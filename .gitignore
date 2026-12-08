@@ -6,6 +6,4 @@ __pycache__/
 data/
 .venv/
 kaggle_solution/cache/
-kaggle_solution/submission*.csv
-kaggle_solution/teammate/cache/
-kaggle_solution/teammate/submissions/
+kaggle_solution/submissions/
